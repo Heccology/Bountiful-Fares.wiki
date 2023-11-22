@@ -1,0 +1,1 @@
+Fruit Logs are a variant of Log blocks which are thinner and cannot be crafted into planks or other wood blocks.
