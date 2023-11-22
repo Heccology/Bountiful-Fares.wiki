@@ -1,0 +1,1 @@
+Fruit Trees are types of trees which are made of Fruit Logs, Fruit Leaves, and bear Fruit. 
