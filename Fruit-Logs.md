@@ -3,3 +3,4 @@ Stripped Fruit Logs can be obtained by using an Axe on a Fruit Log.
 In addition, Fruit Wood blocks can be obtained by crafting four Fruit Logs in a square, similarly to other logs.
 
 There are four variants of Fruit Logs, each corresponding to different Fruit Trees: Apple, Orange, Lemon, and Plum.
+![Apple, Orange, Lemon, and Plum logs](https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_logs.gif)
