@@ -7,4 +7,5 @@ There are four variants of Fruit Logs, each corresponding to different Fruit Tre
 <div style="margin: auto;">
 
 ![A caption goes here](https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_logs.gif) 
+width="200" height="200"
 </div>
