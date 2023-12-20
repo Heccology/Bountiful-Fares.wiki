@@ -1,0 +1,1 @@
+Lemons are food items that can be collected from Lemon Trees.
