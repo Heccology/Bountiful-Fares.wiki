@@ -4,4 +4,6 @@ There are four variants of Fruit leaves, each corresponding to each Fruit Tree t
 
 In addition, there are two types of leaves for each variant: normal and flowering. Flowering Fruit Leaves have a higher chance of dropping saplings compared to normal Fruit Leaves.
 
+If fertilized with Bone Meal, Fruit will grow from the bottom similarly to Mangrove Leaves and Mangrove Propagules.
+
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_leaves.gif" width="377" height="200">
