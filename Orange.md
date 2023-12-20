@@ -1,1 +1,1 @@
-Oranges are food items that can be collected from Orange Trees.
+Oranges are food items that can be collected from [Orange Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
