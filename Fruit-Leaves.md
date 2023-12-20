@@ -1,0 +1,1 @@
+Fruit Leaves are a type of Leaves that generate on [Fruit Trees.]()
