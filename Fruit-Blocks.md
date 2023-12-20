@@ -1,0 +1,1 @@
+Fruit Blocks are types of compacted blocks made from Fruit.
