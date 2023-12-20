@@ -10,4 +10,4 @@ There are four variants of Fruit Logs, each corresponding to different [Fruit Tr
 
 If a Fruit Log is surrounded by four matching Fruit Leaves (Normal or Flowering), the log will appear "leafy".
 
-<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/leafy_fruit_logs.gif" width="377" height="200">
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/leafy_fruit_logs.gif" width="200" height="377">
