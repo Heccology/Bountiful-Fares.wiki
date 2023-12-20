@@ -8,6 +8,6 @@ There are four variants of Fruit Logs, each corresponding to different [Fruit Tr
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_logs.gif" width="200" height="200">
 
-If a Fruit Log is surrounded by four matching [Fruit Leaves](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Leaves) perpendicularly to the direction of the log (Normal or Flowering), the log will appear "leafy".
+If a Fruit Log is surrounded by four matching [Fruit Leaves](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Leaves) perpendicular to the direction of the log (Normal or Flowering), the log will appear "leafy".
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/leafy_fruit_logs.gif" width="200" height="223">
