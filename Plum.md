@@ -1,0 +1,1 @@
+Plums are food items that can be collected from [Plum Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
