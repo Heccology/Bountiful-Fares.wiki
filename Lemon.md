@@ -1,1 +1,1 @@
-Lemons are food items that can be collected from Lemon Trees.
+Lemons are food items that can be collected from [Lemon Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
