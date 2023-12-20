@@ -1,4 +1,4 @@
 Fruit Trees are types of trees which are made of Fruit Logs, Fruit Leaves, and bear Fruit. 
 
 There are four variants of Fruit Trees, each corresponding to each fruit type: Apple, Orange, Lemon, and Plum.
-<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_trees.gif" width="200" height="200">
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_trees.gif" width="200" height="244">
