@@ -2,7 +2,7 @@ Fruit Leaves are a type of Leaves that generate on [Fruit Trees.](https://github
 
 There are four variants of Fruit leaves, each corresponding to each Fruit Tree type: Apple, Orange, Lemon, and Plum.
 
-In addition, there are two types of leaves for each variant: normal and flowering. Flowering Fruit Leaves have a higher chance of dropping saplings compared to normal Fruit Leaves. Flowering Fruit Leaves are considered flowers by Bees.
+In addition, there are two types of leaves for each variant: Normal and Flowering. Flowering Fruit Leaves have a higher chance of dropping saplings compared to Normal Fruit Leaves. Flowering Fruit Leaves are considered flowers by Bees.
 
 If fertilized with Bone Meal, Fruit will grow from the bottom similarly to Mangrove Leaves and Mangrove Propagules.
 
