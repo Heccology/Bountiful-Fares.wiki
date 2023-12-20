@@ -1,1 +1,2 @@
 Fruit Trees are types of trees which are made of Fruit Logs, Fruit Leaves, and bear Fruit. 
+There are four variants of Fruit Trees, each corresponding to each fruit type (Apple, Orange, Lemon, and Plum.)
