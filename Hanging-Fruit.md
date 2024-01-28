@@ -1,1 +1,1 @@
-Hanging Fruit are plant blocks that generates on [Fruit Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
+Hanging Fruit are plant blocks that generates on [Fruit Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees). Right clicking a fully grown Hanging Fruit will drop it's respective item.
