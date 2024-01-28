@@ -3,3 +3,12 @@ Fruit Trees are types of trees which are made out of [Fruit Logs](https://github
 There are four variants of Fruit Trees, each corresponding to each fruit type: Apple, Orange, Lemon, and Plum.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_trees.gif" width="200" height="232">
+
+# Generation
+Apple Trees generate in Forest biomes.
+
+Orange Trees generate in Jungle and Sparse Jungle biomes.
+
+Lemon Trees generate in River biomes AKA on riverbanks.
+
+Plum Trees generate in Meadow and Flower Forest biomes.
