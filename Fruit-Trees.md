@@ -4,7 +4,7 @@ There are four variants of Fruit Trees, each corresponding to each fruit type: A
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fruit_trees.gif" width="200" height="232">
 
-# Generation
+## Generation
 Apple Trees generate in Forest biomes.
 
 Orange Trees generate in Jungle and Sparse Jungle biomes.
