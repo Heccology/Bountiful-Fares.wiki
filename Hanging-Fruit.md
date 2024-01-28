@@ -1,1 +1,1 @@
-Hanging Fruit are a plant block that generates on Fruit Trees.
+Hanging Fruit are plant blocks that generates on Fruit Trees.
