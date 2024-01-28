@@ -1,1 +1,1 @@
-Hanging Fruit are plant blocks that generates on Fruit Trees.
+Hanging Fruit are plant blocks that generates on [Fruit Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
