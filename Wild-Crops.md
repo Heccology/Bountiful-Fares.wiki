@@ -1,5 +1,7 @@
 Wild Crops are plants that are a means of obtaining crops from nature. There are 6 variants, corresponding to each crop type: Wheat, Carrots, Potatoes, Beetroots, Maize, and Leeks.
 
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/wild_crops.gif" width="200" height="200">
+
 ## Generation
 - Wild Wheat generates in Plains, Forest, and Savanna biomes, with larger patches in Savanna biomes.
 - Wild Carrots generate in Plains, Sunflower Plains, and Forest biomes, with larger patches in Plains biomes.
