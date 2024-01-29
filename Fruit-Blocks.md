@@ -3,3 +3,5 @@ Fruit Blocks can be eaten up to four times, similarly to cakes. Golden Apple Blo
 
 Fruit Blocks are affected by gravity, and will fall if there are no supporting blocks underneath it, regardless on how many slices are left.
 If a Fruit Block that has been eaten is broken by while falling, nothing will drop. If broken by hand, a few corresponding fruit items will drop, depending on how much of the block is left.
+
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/apple_block.gif" width="200" height="200">
