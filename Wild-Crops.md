@@ -1,0 +1,9 @@
+Wild Crops are plants that are a means of obtaining crops from nature. There are 6 variants, corresponding to each crop type: Wheat, Carrots, Potatoes, Beetroots, Maize, and Leeks.
+
+## Generation
+- Wild Wheat generates in Plains, Forest, and Savanna biomes, with larger patches in Savanna biomes.
+- Wild Carrots generate in Plains, Sunflower Plains, and Forest biomes, with larger patches in Plains biomes.
+- Wild Potatoes generate in Forest, Dark Forest, and Savanna Biomes, with larger patches in Dark Forest biomes.
+- Wild Beetroots generate in Plains, Forest, Old Growth Taiga and Meadow biomes, with larger patches in Meadow biomes.
+- Wild Maize generate in Savanna and Mangrove Swamp biomes, with larger patches in Mangrove Swamp biomes.
+- Wild Leeks generate in Plains on riverbanks, with larger patches on riverbanks.
