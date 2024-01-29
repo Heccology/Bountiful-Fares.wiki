@@ -1,5 +1,7 @@
 Gristmills are workstations that are able to grind materials into others. 
 
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/gristmill.png" width="200" height="200">
+
 ## Recipes
 Wheat or Maize = 2 Flour
 
