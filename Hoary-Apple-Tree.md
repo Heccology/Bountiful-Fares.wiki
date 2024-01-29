@@ -3,3 +3,5 @@ Hoary Apple Trees are distant relatives of Fruit Trees, whose saplings can be ob
 Hoary Leaves can be bonemealed to reproduce hanging Hoary Apples beneath it, similarly to [Fruit Leaves.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Leaves)
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/hoary_tree.png" width="500" height="500">
+
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/hoary_wood_set.png" width="500" height="500">
