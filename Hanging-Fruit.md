@@ -5,5 +5,5 @@ Hanging Fruit are plant blocks that generates on [Fruit Trees.](https://github.c
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/hanging_lemon.gif" width="200" height="200">
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/hanging_plum.gif" width="200" height="200">
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/hanging_hoary_apple.gif" width="200" height="200">
-
+<br>
 Hoary apples can be obtained from Hoary Apple Trees.
