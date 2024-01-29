@@ -1,4 +1,5 @@
 Fruit Blocks are types of compacted blocks made from Fruit with unique properties.
 Fruit Blocks can be eaten up to four times, similarly to cakes. Golden Apple Blocks will also apply status effects normally applied when eating a Golden Apple.
+
 Fruit Blocks are affected by gravity, and will fall if there are no supporting blocks underneath it, regardless on how many slices are left.
 If a Fruit Block that has been eaten is broken by while falling, nothing will drop. If broken by hand, a few corresponding fruit items will drop, depending on how much of the block is left.
