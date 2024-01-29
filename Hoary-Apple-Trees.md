@@ -1,0 +1,1 @@
+Hoary Apple Trees are distant relatives of Fruit Trees, whose saplings can be obtained through a Sniffer. 
