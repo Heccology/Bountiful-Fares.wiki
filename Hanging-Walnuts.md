@@ -1,1 +1,0 @@
-Hanging Walnuts are variants of Hanging Fruit that generate on Walnut Trees.
