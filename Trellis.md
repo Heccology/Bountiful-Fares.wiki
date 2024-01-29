@@ -1,0 +1,1 @@
+Trellises are farmland-type blocks used to farm Vine Crops.
