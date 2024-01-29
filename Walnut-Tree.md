@@ -1,0 +1,1 @@
+Walnut Trees are trees that are made up of Walnut wood, leaves, and bear Walnuts.
