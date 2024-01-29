@@ -1,3 +1,3 @@
-Oranges are citrus fruit items that can be obtained from [Orange Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees).
+Oranges are citrus fruit items that can be obtained from [Orange Trees.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Fruit-Trees)
 
 ## Features
