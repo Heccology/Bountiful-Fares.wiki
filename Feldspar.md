@@ -1,4 +1,4 @@
-Feldspar is a resource obtainable through milling Granite, Andesite, Diorite, or Tuff in a [Gristmill.] (https://github.com/Heccology/Bountiful-Cuisine/wiki/Gristmill) It's main use is for crafting Ceramic related blocks and items.
+Feldspar is a resource obtainable through milling Granite, Andesite, Diorite, or Tuff in a [Gristmill.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Gristmill) It's main use is for crafting Ceramic related blocks and items.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/feldspar.png" width="200" height="200">
 
