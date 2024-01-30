@@ -1,5 +1,6 @@
 Wild Crops are plants that are a means of obtaining crops from nature. There are 6 variants, corresponding to each crop type: Wheat, Carrots, Potatoes, Beetroots, Maize, and Leeks.
-When broken, a single seed or root item will drop depending on the type.
+
+When broken, a single seed or root item will drop depending on the type. If a Silk Touch tool is used to break a Wild Crop, it will remain as-is, allowing for use in decoration.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/wild_crops.gif" width="200" height="200">
 
