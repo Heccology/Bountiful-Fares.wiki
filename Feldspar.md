@@ -1,0 +1,1 @@
+Feldspar is a resource obtainable through milling Granite, Andesite, Diorite, or Tuff in a [Gristmill.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Gristmill)
