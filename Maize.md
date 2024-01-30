@@ -7,4 +7,5 @@ Maize Crops are two tall crops, planted on farmland, whose seeds can be obtained
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/maize.gif" width="200" height="200">
 
-
+## Features
+- Flour
