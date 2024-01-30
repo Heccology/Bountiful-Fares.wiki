@@ -3,4 +3,6 @@ Leek Crops are crops planted on farmland whose seeds can be obtained through [Wi
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/leek.png" width="200" height="200">
 
+<br>
+
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/leeks.gif" width="200" height="200">
