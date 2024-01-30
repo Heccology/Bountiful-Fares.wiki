@@ -1,1 +1,0 @@
-Vine Crops are variants of crops that are grown on [Trellises.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Trellis) There are four types: Passion Fruit, Elderberry, Glow Berry, and Lapisberry.
