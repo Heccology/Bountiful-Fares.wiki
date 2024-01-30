@@ -1,0 +1,1 @@
+Lapisberries are ancient berries that can be grown on [Trellises](https://github.com/Heccology/Bountiful-Cuisine/wiki/Trellis) and it's seeds can be obtained through a Sniffer.
