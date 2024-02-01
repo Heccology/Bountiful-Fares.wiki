@@ -1,0 +1,1 @@
+Tinged Glass is a variant of Glass that is only half transparent, lowering the light level of light passing through it by around half. It can be crafted using Glass and Feldspar, in a pattern similar to Tinted Glass.
