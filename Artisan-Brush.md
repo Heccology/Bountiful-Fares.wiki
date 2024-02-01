@@ -1,0 +1,1 @@
+Artisan Brushes are variants of Brushes used to dye ceramic blocks more easily.
