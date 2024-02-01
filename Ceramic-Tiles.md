@@ -1,0 +1,1 @@
+Ceramic Tiles are decorative blocks that can be dyed almost any color, similarly to Leather Armor items.
