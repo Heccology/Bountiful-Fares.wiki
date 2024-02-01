@@ -1,0 +1,1 @@
+Ceramic Dishes are decorative blocks that is able to display an item on it.
