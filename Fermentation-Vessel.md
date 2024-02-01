@@ -1,0 +1,1 @@
+Fermentation Vessels are workstation blocks used to ferment ingredients into new resources.
