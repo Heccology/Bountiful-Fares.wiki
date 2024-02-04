@@ -1,4 +1,4 @@
-Ceramic Dishes are decorative blocks that are able to display any item.
+Ceramic Dishes are decorative blocks that are able to display any item and can be dyed like [other ceramic blocks.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Misc-Ceramic-Blocks).
 
 Most food items without containers can be eaten directly from a dish, with status effects also being applied. Other special effects like Chorus Fruit teleportation will also be applied.
 
