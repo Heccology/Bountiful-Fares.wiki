@@ -5,3 +5,6 @@ They can either be crafted with combinatinons of dyes, or dyed using an [Artisan
 If interacted with a Sponge, it will become Checkered Ceramic Tiles. Using any dye item will reverse this.
 
 Both normal and Checkered Ceramic Tiles have stair and slab variants.
+
+## Technical Notes
+Custom dye colors should work automatically, so no extra work is needed for compatibility.
