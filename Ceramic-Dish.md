@@ -1,4 +1,4 @@
-Ceramic Dishes are decorative blocks that are able to display any item on it.
+Ceramic Dishes are decorative blocks that are able to display any item.
 
 Most food items without containers can be eaten directly from a dish, with status effects also being applied. Other special effects like Chorus Fruit Teleportation will also be applied.
 
