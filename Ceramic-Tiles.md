@@ -1,3 +1,7 @@
 Ceramic Tiles are decorative blocks that can be dyed almost any color, similarly to Leather Armor items.
 
 They can either be crafted with combinatinons of dyes, or dyed using an [Artisan Brush.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Artisan-Brush)
+
+If interacted with a Sponge, it will become Checkered Ceramic Tiles. Using any dye item will reverse this.
+
+Both normal and Checkered Ceramic Tiles have stair and slab variants.
