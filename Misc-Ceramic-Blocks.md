@@ -1,4 +1,4 @@
-Ceramic Pressure Plates are variants of Pressure Plates made from ceramic, which can be dyed similarly to [Ceramic Tiles.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Ceramic-TIles). Their delay is much quicker than other types, being almost instantaneous.
+Ceramic Pressure Plates are variants of Pressure Plates made from ceramic, which can be dyed similarly to [Ceramic Tiles.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Ceramic-TIles) Their delay is much quicker than other types, being almost instantaneous.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/ceramic_pressure_plate.png" width="200" height="200">
 
