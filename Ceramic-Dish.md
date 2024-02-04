@@ -1,6 +1,6 @@
 Ceramic Dishes are decorative blocks that are able to display any item.
 
-Most food items without containers can be eaten directly from a dish, with status effects also being applied. Other special effects like Chorus Fruit Teleportation will also be applied.
+Most food items without containers can be eaten directly from a dish, with status effects also being applied. Other special effects like Chorus Fruit teleportation will also be applied.
 
 Shift-clicking a Ceramic Dish with an empty hand will remove the item. Hoppers can also input and extract items from it.
 
