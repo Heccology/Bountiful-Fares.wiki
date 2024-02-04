@@ -1,4 +1,4 @@
-Walnut Mulch is a gravity-affected block created by milling Walnuts. Similarly to Snow, it can be placed in layers, with up to 8 in the same block. It's items can also be crafted into brown dye.
+Walnut Mulch is a gravity-affected block created by milling Walnuts. Similarly to Snow, it can be placed in layers, with up to 8 in the same block. It's items can also be crafted into Brown Dye.
 
 4 Walnut Mulch can be crafted into a Walnut Mulch Block, which acts like any other block.
 
