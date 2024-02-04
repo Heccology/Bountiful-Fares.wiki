@@ -2,4 +2,6 @@ Tinged Glass is a variant of Glass that is only half transparent, lowering the l
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/tinged_glass.png" width="200" height="200">
 
-<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/tinged_glass_demo.gif" width="409" height="200">
+<br>
+
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/tinged_glass_demo.gif" width="818" height="400">
