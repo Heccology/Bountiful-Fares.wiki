@@ -1,5 +1,9 @@
 Ceramic Dishes are decorative blocks that is able to display an item on it.
 
+Most food items without containers can be eaten directly from a dish, with status effects also being applied. Other special effects like Chorus Fruit Teleportation will also be applied.
+
+Shift-clicking a Ceramic Dish with an empty hand will remove the item. Hoppers can also input and extract items from it.
+
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/ceramic_dish.gif" width="200" height="200">
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/ceramic_dish_item.gif" width="200" height="200">
