@@ -1,4 +1,4 @@
-Wild Crops are plants that are a means of obtaining crops from nature. There are 6 variants, corresponding to each crop type: Wheat, Carrots, Potatoes, Beetroots, [Maize](https://github.com/Heccology/Bountiful-Cuisine/wiki/Maize), and [Leeks](https://github.com/Heccology/Bountiful-Cuisine/wiki/Leeks). The leaves of Wild Crops are biome-tinted as well, similarly to Grass.
+Wild Crops are plants that are a means of obtaining crops from nature. There are 6 variants, corresponding to each crop type: Wheat, Carrots, Potatoes, Beetroots, [Maize](https://github.com/Heccology/Bountiful-Cuisine/wiki/Maize), and [Leeks](https://github.com/Heccology/Bountiful-Cuisine/wiki/Leek). The leaves of Wild Crops are biome-tinted as well, similarly to Grass.
 
 When broken, a single seed or root item will drop depending on the type. If a Silk Touch tool is used to break a Wild Crop, it will remain as-is, allowing for use in decoration.
 
