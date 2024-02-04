@@ -8,3 +8,6 @@ Shift-clicking a Ceramic Dish with an empty hand will remove the item. Hoppers c
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/ceramic_dish_item.gif" width="200" height="200">
 
+## Technical Notes
+
+To allow an item to be able to be eaten from a Ceramic Dish, add it to the `eatable_on_dish` item tag.
