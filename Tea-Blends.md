@@ -1,4 +1,4 @@
-Tea Blends are items used to create tea related items. They come in 6 variants for each type of tea: [Green](https://github.com/Heccology/Bountiful-Cuisine/Tea-Shrub), [Black](https://github.com/Heccology/Bountiful-Cuisine/Tea-Shrub), [Chamomile](https://github.com/Heccology/Bountiful-Cuisine/Chamomile-Flowers), Honeysuckle, Bellflower, and Torchflower.
+Tea Blends are items used to create tea related items. They come in 6 variants for each type of tea: [Green](https://github.com/Heccology/Bountiful-Cuisine/wiki/Tea-Shrub), [Black](https://github.com/Heccology/Bountiful-Cuisine/wiki/Tea-Shrub), [Chamomile](https://github.com/Heccology/Bountiful-Cuisine/wiki/Chamomile-Flowers), Honeysuckle, Bellflower, and Torchflower.
 
 They can be crafted in a [Gristmill.](https://github.com/Heccology/Bountiful-Cuisine/wiki/Gristmill)
 
