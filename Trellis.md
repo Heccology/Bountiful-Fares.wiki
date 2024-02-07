@@ -1,4 +1,5 @@
 Trellises are blocks used to farm Vine Crops.
+
 Four Vine Crops can be farmed on Trellises: [Passion Fruit](https://github.com/Heccology/Bountiful-Cuisine/wiki/Passion-Fruit), [Elderberries](https://github.com/Heccology/Bountiful-Cuisine/wiki/Elderberries), Glow Berries, and [Lapisberries](https://github.com/Heccology/Bountiful-Cuisine/wiki/Lapisberries). Each has four stages of growth, and can be harvested infinitely, similarly to Sweet Berry Bushes.
 Shearing it will hinder it from growing, allowing for any state to be used as decoration.
 
