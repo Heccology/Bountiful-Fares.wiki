@@ -27,8 +27,8 @@ Honey Bottle = Mead Bottle
 
 Custom fermentation recipes can be registered using `addRecipe` method the FermentationRecipes class.
 
-Recipes can also use a custom container item, which can be registered using the `addRecipeWithCollector` class. A unique warning message will be used for different items, which can be translated using the key `warning.bountifulcuisine.fermentation_vessel.[COLLECTOR ITEM ID]`
+Recipes can also use a custom container item using the fourth parameter (can be null if none is needed). A unique warning message will be used for different items, which can be translated using the key `warning.bountifulcuisine.fermentation_vessel.[COLLECTOR ITEM ID]`
 
-Also, if an input item for a fermentation recipe should have a remaining item (for example, Glass Bottles from a Honey Bottle), `addRecipeWithRemainder` can be used to specify so.
+Also, if an input item for a fermentation recipe should have a remaining item (for example, Glass Bottles from a Honey Bottle), the second parameter can be used to do so (can be null if not needed).
 
 An example of how fermentation recipes can be registered can be found [here](https://github.com/Heccology/Bountiful-Cuisine/blob/main/src/main/java/net/hecco/bountifulcuisine/util/ModRegistries.java).
