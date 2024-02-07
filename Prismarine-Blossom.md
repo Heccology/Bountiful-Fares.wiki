@@ -2,4 +2,4 @@ Prismarine Blossoms are blocks obtained by growing a [Spongekin](https://github.
 
 If broken with Silk Touch, the Prismarine Blossom can be obtained.
 
-<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/prismarine_blossom.png" width="200" height="200">
+<img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/prismarine_blossom.png" width="250" height="250">
