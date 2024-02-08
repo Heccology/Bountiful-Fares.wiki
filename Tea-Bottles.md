@@ -1,3 +1,3 @@
-Tea Bottles are food items that are crafted with Tea Blends. There are 6 types, each corresponding to each type of tea: Green, Black, Chamomile, Honeysuckle, Bellflower, and Torchflower.
+Tea Bottles are food items that are crafted with Tea Blends. There are 6 types, each corresponding to each type of tea: [Green](https://github.com/Heccology/Bountiful-Cuisine/wiki/Tea-Shrub), [Black](https://github.com/Heccology/Bountiful-Cuisine/wiki/Tea-Shrub), [Chamomile](https://github.com/Heccology/Bountiful-Cuisine/wiki/Chamomile-Flowers), [Honeysuckle](https://github.com/Heccology/Bountiful-Cuisine/wiki/Honeysuckle), [Bellflower](https://github.com/Heccology/Bountiful-Cuisine/wiki/Violet-Bellflower), and Torchflower.
 
 When consumed, Ebullience will be applied to the player for 1:30.
