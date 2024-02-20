@@ -10,4 +10,4 @@ Shift-clicking a Ceramic Dish with an empty hand will remove the item. Hoppers c
 
 ## Technical Notes
 
-To allow an item to be able to be eaten from a Ceramic Dish, add it to the `eatable_on_dish` item tag. Status effects usually applied when eating the item will automatically be applied when eaten from a dish, as well as if it ignores hunger or not.
+To allow an item to be able to be eaten from a Ceramic Dish, add it to the `eatable_on_dish` item tag. Status effects usually applied when eating the item will automatically be applied when eaten from a dish, as well as if it ignores hunger or not. Custom effects, like chorus teleportation, may require a mixin to function when eaten from a dish.
