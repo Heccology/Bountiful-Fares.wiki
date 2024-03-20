@@ -1,4 +1,4 @@
-Gristmills are workstations that are able to grind materials into others. 
+Gristmills are workstations that are able to grind materials into others. They can be crafted with 5 Planks, 3 Bricks, and 1 Iron Ingot.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/gristmill.gif" width="200" height="200">
 
