@@ -9,7 +9,7 @@ Increases attack speed by 15%
 
 Increases attack damage by 20%
 
-### Foods that apply Enrichment
+## Foods that apply Enrichment
 Mushroom Stuffed Potato
 
 Berry Stuffed Potato
