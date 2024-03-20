@@ -1,0 +1,1 @@
+Flour is an ingredient made by milling either Wheat or [Maize](https://github.com/Heccology/Bountiful-Cuisine/wiki/Maize) in a [Gristmill](https://github.com/Heccology/Bountiful-Cuisine/wiki/Gristmill).
