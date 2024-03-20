@@ -2,6 +2,7 @@ Enrichment is a status effect which slightly improves most major stats. It can b
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/enrichment.png" width="200" height="200">
 
+
 Increases movement speed by 8%
 
 Increases attack speed by 15%
