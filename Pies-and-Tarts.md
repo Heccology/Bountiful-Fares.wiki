@@ -1,0 +1,1 @@
+Pies and Tarts are placeable food items that can be eaten similarly to Cakes. There are 5 variants of pie, one for each fruit type: Apple, Orange, Lemon, Plum, and Hoary. Also, there are 5 variants of Tarts, one for each berry type: Passion Fruit, Elderberry, Glow Berry, Lapisberry, and Sweet Berry.
