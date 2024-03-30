@@ -9,7 +9,7 @@ Some recipes require a container to fill the result with, either a Glass Bottle 
 ## Recipes
 Spider Eye = Fermented Spider Eye
 
-Orange or Lemon = Citric Acid
+Orange or Lemon = Citrus Essence
 
 Apple = Apple Cider Jar
 
