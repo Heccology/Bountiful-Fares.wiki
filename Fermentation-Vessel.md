@@ -31,4 +31,4 @@ Recipes can also use a custom container item using the fourth parameter (can be 
 
 Also, if an input item for a fermentation recipe should have a remaining item (for example, Glass Bottles from a Honey Bottle), the second parameter can be used to do so (can be null if not needed).
 
-An example of how fermentation recipes can be registered can be found [here](https://github.com/Heccology/Bountiful-Cuisine/blob/main/src/main/java/net/hecco/bountifulcuisine/util/ModRegistries.java).
+An example of how fermentation recipes can be registered can be found [here](https://github.com/Heccology/Bountiful-Fares/blob/main/src/main/java/net/hecco/bountifulcuisine/util/ModRegistries.java).
