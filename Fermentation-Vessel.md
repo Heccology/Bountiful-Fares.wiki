@@ -2,7 +2,7 @@ Fermentation Vessels are workstation blocks crafted from Ceramic Clay and are us
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fermentation_vessel.gif" width="200" height="200">
 
-To ferment an item, a Fermentation Vessel should be filled with water using a Water Bottle, along with the item. Fermenting can take approximately 5 minutes, with a sound effect alerting the process has completed. There is no visual way to determine whether or not it has finished.
+To ferment an item, a Fermentation Vessel should be filled with water using a Water Bottle, along with the item. Fermenting can take approximately 5 minutes, with a sound effect alerting the process has completed. When a Fermentation Vessel has finished fermenting, it will become slightly stained.
 
 Some recipes require a container to fill the result with, either a Glass Bottle or Jar. A message will appear if a player is not using the correct container. 
 
