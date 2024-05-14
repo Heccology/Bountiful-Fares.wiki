@@ -130,4 +130,4 @@ for (TrellisVariant trellis : TrellisVariants.TrellisVariants) {
 ```
 ***
 
-**NOTE: **Custom vine crops and decorative vines aren't possible right now due to technical limitations.
+**NOTE:** Custom vine crops and decorative vines aren't possible right now due to technical limitations.
