@@ -1,3 +1,4 @@
+## Registration
 Trellis variants can be created by creating a new instance of the TrellisVariant class. This is what an example registry of a new Trellis type would look like:
 
 ```java
@@ -98,6 +99,7 @@ public LootTable.Builder plantedTrellisDrops(Block block, Item plant, Block trel
         }
 ```
 
+## Methods
 There are a few methods you can use to get certain values of a Trellis variant:
 
 `.getName()` - gets the name/id of the Trellis variant (for example, "redwood")
