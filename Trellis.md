@@ -9,4 +9,6 @@ Shearing it will hinder it from growing, allowing for any state to be used as de
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/decorative_trellises.gif" width="250" height="250">
 
-In addition, Rose Bushes, Lilacs, Peonies, Sunflowers, and Vines can also be planted on Trellises. If flowers planted on Trellises are bonemealed, they will be duplicated similarly to their block counterparts. Shearing it will remove the plant from the Trellis.
+In addition, Rose Bushes, Lilacs, Peonies, Sunflowers, Vines, Weeping Vines and Twisting Vines can also be planted on Trellises. If flowers planted on Trellises are bonemealed, they will be duplicated similarly to their block counterparts. Shearing it will remove the plant from the Trellis.
+
+(As of version 1.2.0) Trellises come in 13 variants for each wood type.
