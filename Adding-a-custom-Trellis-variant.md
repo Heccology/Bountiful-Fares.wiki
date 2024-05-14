@@ -12,6 +12,8 @@ The second parameter is the name/id of the trellis variant. (dont include "trell
 
 The final parameter is the planks item for the wood type of the trellis - this is used for generating the crafting recipe. You can ignore it if there is no corresponding planks item, or if you are going to use a custom recipe for it.
 
+***
+
 The following code can be copied into your data generation class(es) to generate the other files needed for the trellis, such as the model and loot table. Be sure to replace the MOD_ID string with the mod's mod id.
 
 ## Loot Table Generation
@@ -110,11 +112,13 @@ There are a few methods you can use to get certain values of a Trellis variant:
 
 `.getPlanks()` - gets the planks item related to the Trellis variant (for example, REDWOOD_PLANKS)
 
+***
 
 To refer to a specific Trellis, you can use the `.getTrellisFromVariant()`, `.getCropTrellisFromVariant()`, and `.getDecorTrellisFromVariant()` methods in the `TrellisUtil` class. As an example, you could use this code to add a Redwood Trellis to an item group:
 ```java
 entries.add(TrellisUtil.getTrellisFromVariant(ExampleModTrellises.REDWOOD))
 ```
+***
 
 The `TrellisVariants`, `VineCrops`, and `DecorativeVines` lists in the `TrellisVariants` class can be used to get every variant of each trellis part and use it in a loop. if you have multiple custom Trellis variants and you want to add them to an item group iteratively, you could do something like this:
 ```java
@@ -124,5 +128,6 @@ for (TrellisVariant trellis : TrellisVariants.TrellisVariants) {
     }
 }
 ```
+***
 
-### **NOTE: **Custom vine crops and decorative vines aren't possible right now due to technical limitations.
+**NOTE: **Custom vine crops and decorative vines aren't possible right now due to technical limitations.
