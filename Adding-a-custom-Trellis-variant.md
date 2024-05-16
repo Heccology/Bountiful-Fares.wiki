@@ -3,102 +3,94 @@ Trellis variants can be created by creating a new instance of the TrellisVariant
 
 ```java
 public class ExampleModTrellises {
-    public static final TrellisVariant REDWOOD = new TrellisVariant("examplemod", "redwood", ExampleModItems.REDWOOD_PLANKS);
+    public static final ArrayList<Block> TRELLIS_RENDER_CUTOUT = new ArrayList<>();
+
+    public static final TrellisVariant REDWOOD = new TrellisVariant("exampletrellises", "redwood", REDWOOD_PLANKS.asItem(), TRELLIS_RENDER_CUTOUT);
 }
 ```
+
 The first parameter is your mod id and is used to specify what mod id it will register trellis blocks under.
 
 The second parameter is the name/id of the trellis variant. (dont include "trellis" in the name, it is added automatically)
 
-The final parameter is the planks item for the wood type of the trellis - this is used for generating the crafting recipe. You can ignore it if there is no corresponding planks item, or if you are going to use a custom recipe for it.
+The third parameter is the planks item for the wood type of the trellis - this is used for generating the crafting recipe. You can ignore it if there is no corresponding planks item, or if you are going to use a custom recipe for it.
+
+The `TRELLIS_RENDER_CUTOUT` list is used for specifying the render layer that the Trellis blocks should be on. it is given when registering a Trellis variant as it automatically adds the block generated to the list which you can use.
+
+This is what your mod's client class should look like:
+```java
+public void onInitializeClient() {
+    for (Block block : ExampleModTrellises.TRELLIS_RENDER_CUTOUT) {
+        BlockRenderLayerMap.INSTANCE.putBlock(block, RenderLayer.getCutout());
+    }
+}
+
+This ensures that the texture of your trellis variant is transparent.
+```
 
 ***
 
-The following code can be copied into your data generation class(es) to generate the other files needed for the trellis, such as the model and loot table. Be sure to replace the MOD_ID string with the mod's mod id.
+The following code can be copied into your data generation class(es) to generate the other files needed for the Trellis variant:
 
 ## Loot Table Generation
 ```java
-       for (TrellisVariant trellis: TrellisVariants.TrellisVariants) {
-            if (Objects.equals(trellis.getId(), "MOD_ID")) {
-                addDrop(TrellisUtil.getTrellisFromVariant(trellis));
-                for (VineCrop crop : TrellisVariants.VineCrops) {
-                    addDrop(TrellisUtil.getCropTrellisFromVariant(trellis, crop),
-                            plantedTrellisDrops(
-                                    TrellisUtil.getCropTrellisFromVariant(trellis, crop),
-                                    crop.getSeedsItem(),
-                                    TrellisUtil.getTrellisFromVariant(trellis)));
-                }
-                for (DecorativeVine vine : TrellisVariants.DecorativeVines) {
-                    addDrop(TrellisUtil.getDecorTrellisFromVariant(trellis, vine),
-                            plantedTrellisDrops(
-                                    TrellisUtil.getDecorTrellisFromVariant(trellis, vine),
-                                    vine.getPlantItem(),
-                                    TrellisUtil.getTrellisFromVariant(trellis)));
-                }
-            }
-        }
+    @Override
+    public void generate() {
+            registerTrellisLootTables(ExampleModTrellises.REDWOOD);
+    }
 
-public LootTable.Builder plantedTrellisDrops(Block block, Item plant, Block trellis) {
-        return LootTable.builder()
+
+    public void cropTrellisDrops(TrellisVariant trellis, VineCrop crop) {
+        addDrop(TrellisUtil.getCropTrellisFromVariant(trellis, crop), LootTable.builder()
                 .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(block, ItemEntry.builder(plant))))
+                        .with(this.applyExplosionDecay(TrellisUtil.getCropTrellisFromVariant(trellis, crop), ItemEntry.builder(crop.getCropItem()))))
                 .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(block, ItemEntry.builder(trellis))));
-}
+                        .with(this.applyExplosionDecay(TrellisUtil.getCropTrellisFromVariant(trellis, crop), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
+    }
+    public void decorTrellisDrops(TrellisVariant trellis, DecorativeVine vine) {
+        addDrop(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), LootTable.builder()
+                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(this.applyExplosionDecay(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), ItemEntry.builder(vine.getPlantItem()))))
+                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                        .with(this.applyExplosionDecay(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
+    }
+    public void registerTrellisLootTables(TrellisVariant trellis) {
+        addDrop(TrellisUtil.getTrellisFromVariant(trellis));
+        for (VineCrop crop : TrellisVariants.VineCrops) {
+            cropTrellisDrops(trellis, crop);
+        }
+        for (DecorativeVine vine : TrellisVariants.DecorativeVines) {
+            decorTrellisDrops(trellis, vine);
+        }
+    }
 ```
 
 ## Block Model Generation
 ```java
-       for (TrellisVariant trellis : TrellisVariants.TrellisVariants) {
-            if (Objects.equals(trellis.getId(), "MOD_ID")) {
-                ModTemplateModels.registerTrellis(blockStateModelGenerator, TrellisUtil.getTrellisFromVariant(trellis));
-                for (VineCrop crop : TrellisVariants.VineCrops) {
-                    ModTemplateModels.registerCropTrellis(blockStateModelGenerator,
-                            TrellisUtil.getCropTrellisFromVariant(trellis, crop),
-                            trellis.getTrellisName(),
-                            crop.getName() + "_trellis_vines",
-                            crop.getName() + "_trellis_foliage",
-                            trellis.getId());
-                }
-                for (DecorativeVine vine : TrellisVariants.DecorativeVines) {
-                    ModTemplateModels.registerUpsideDownDecorTrellis(blockStateModelGenerator,
-                            TrellisUtil.getDecorTrellisFromVariant(trellis, vine),
-                            trellis.getTrellisName(),
-                            vine.getName() + "_trellis_vines",
-                            vine.getName() + "_trellis_foliage",
-                            trellis.getId());
-                }
-            }
-        }
+    @Override
+    public void generateBlockStateModels(BlockStateModelGenerator blockStateModelGenerator) {
+        TrellisUtil.registerTrellisModels(blockStateModelGenerator, ExampleModTrellises.REDWOOD);
+    }
 ```
 
 ## Recipe Generation
 ```java
-        for (TrellisVariant trellis : TrellisVariants.TrellisVariants) {
-            if (Objects.equals(trellis.getId(), "MOD_ID")) {
-                if (trellis.getPlanks() != Items.STICK) {
-                    ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, TrellisUtil.getTrellisFromVariant(trellis))
-                            .pattern("# #")
-                            .pattern(" P ")
-                            .pattern("# #")
-                            .input('#', Items.STICK)
-                            .input('P', trellis.getPlanks())
-                            .criterion(hasItem(Items.STICK), conditionsFromItem(Items.STICK))
-                            .criterion(hasItem(trellis.getPlanks()), conditionsFromItem(trellis.getPlanks()))
-                            .group("trellis")
-                            .offerTo(exporter);
-                } else {
-                    ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, TrellisUtil.getTrellisFromVariant(trellis))
-                            .pattern("# #")
-                            .pattern(" # ")
-                            .pattern("# #")
-                            .input('#', Items.STICK)
-                            .criterion(hasItem(Items.STICK), conditionsFromItem(Items.STICK))
-                            .group("trellis")
-                            .offerTo(exporter);
-                }
-            }
-        }
+    @Override
+    public void generate(Consumer<RecipeJsonProvider> exporter) {
+        TrellisUtil.registerTrellisRecipe(exporter, ExampleModTrellises.REDWOOD);
+    }
+```
+If you did not specify a planks item when registering a Trellis Variant, this will not work. You will need to create a custom recipe, like this:
+```java
+    ShapedRecipeJsonBuilder.create(RecipeCategory.DECORATIONS, getTrellisFromVariant(ExampleModTrellises.GOLD))
+                .pattern("# #")
+                .pattern(" # ")
+                .pattern("# #")
+                .input('#', Items.GOLD_NUGGET)
+                .criterion("has_gold",
+                        RecipeProvider.conditionsFromItem(Items.GOLD_NUGGET))
+                .group("trellis")
+                .offerTo(exporter);
 ```
 
 ## Methods
@@ -110,23 +102,13 @@ There are a few methods you can use to get certain values of a Trellis variant:
 
 `.getId()` - gets the mod id that the Trellis variant is registered in (for example, "examplemod")
 
-`.getPlanks()` - gets the planks item related to the Trellis variant (for example, REDWOOD_PLANKS)
+`.getPlanks()` - gets the planks item related to the Trellis variant. Will return null if it wasnt specified (for example, REDWOOD_PLANKS)
 
 ***
 
 To refer to a specific Trellis, you can use the `.getTrellisFromVariant()`, `.getCropTrellisFromVariant()`, and `.getDecorTrellisFromVariant()` methods in the `TrellisUtil` class. As an example, you could use this code to add a Redwood Trellis to an item group:
 ```java
 entries.add(TrellisUtil.getTrellisFromVariant(ExampleModTrellises.REDWOOD))
-```
-***
-
-The `TrellisVariants`, `VineCrops`, and `DecorativeVines` lists in the `TrellisVariants` class can be used to get every variant of each trellis part and use it in a loop. if you have multiple custom Trellis variants and you want to add them to an item group iteratively, you could do something like this:
-```java
-for (TrellisVariant trellis : TrellisVariants.TrellisVariants) {
-    if (Objects.equals(trellis.getId(), "MOD_ID")) {
-        entries.add(TrellisUtil.getTrellisFromVariant(trellis));
-    }
-}
 ```
 ***
 
