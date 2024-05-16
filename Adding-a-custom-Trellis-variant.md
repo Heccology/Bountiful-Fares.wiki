@@ -17,16 +17,15 @@ The third parameter is the planks item for the wood type of the trellis - this i
 
 The `TRELLIS_RENDER_CUTOUT` list is used for specifying the render layer that the Trellis blocks should be on. it is given when registering a Trellis variant as it automatically adds the block generated to the list which you can use.
 
-This is what your mod's client class should look like:
+This is what your mod's client initialization class should look like:
 ```java
 public void onInitializeClient() {
     for (Block block : ExampleModTrellises.TRELLIS_RENDER_CUTOUT) {
         BlockRenderLayerMap.INSTANCE.putBlock(block, RenderLayer.getCutout());
     }
 }
-
-This ensures that the texture of your trellis variant is transparent.
 ```
+This ensures that the texture of your trellis variant is transparent.
 
 ***
 
