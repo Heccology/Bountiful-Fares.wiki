@@ -13,7 +13,7 @@ The first parameter is your mod id and is used to specify what mod id it will re
 
 The second parameter is the name/id of the trellis variant. (dont include "trellis" in the name, it is added automatically)
 
-The third parameter is the planks item for the wood type of the trellis - this is used for generating the crafting recipe. You can ignore it if there is no corresponding planks item, or if you are going to use a custom recipe for it.
+The third parameter is the planks item for the wood type of the trellis - this is used for generating the crafting recipe. Can be. null if you are going to use a custom recipe for it.
 
 The `TRELLIS_RENDER_CUTOUT` list is used for specifying the render layer that the Trellis blocks should be on. it is given when registering a Trellis variant as it automatically adds the block generated to the list which you can use.
 
