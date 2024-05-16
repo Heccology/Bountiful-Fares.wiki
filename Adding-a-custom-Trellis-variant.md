@@ -95,13 +95,13 @@ If you did not specify a planks item when registering a Trellis Variant, this wi
 ## Methods
 There are a few methods you can use to get certain values of a Trellis variant:
 
-`.getName()` - gets the name/id of the Trellis variant (for example, "redwood")
+`.getVariantName()` - gets the name/id of the Trellis variant (for example, "redwood")
 
-`.getTrellisName()` - gets the name/id of the Trellis that would be used for the block id (for example, "redwood_trellis")
+`.getBlockName()` - gets the name/id of the Trellis that would be used for the block id (for example, "redwood_trellis")
 
-`.getId()` - gets the mod id that the Trellis variant is registered in (for example, "examplemod")
+`.getModId()` - gets the mod id that the Trellis variant is registered in (for example, "examplemod")
 
-`.getPlanks()` - gets the planks item related to the Trellis variant. Will return null if it wasnt specified (for example, REDWOOD_PLANKS)
+`.getCraftingItem()` - gets the item used to craft the Trellis variant. Will return null if it wasnt specified (for example, REDWOOD_PLANKS)
 
 ***
 
