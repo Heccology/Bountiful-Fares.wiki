@@ -39,27 +39,17 @@ The following code can be copied into your data generation class(es) to generate
     }
 
 
-    public void cropTrellisDrops(TrellisVariant trellis, VineCrop crop) {
-        addDrop(TrellisUtil.getCropTrellisFromVariant(trellis, crop), LootTable.builder()
-                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(TrellisUtil.getCropTrellisFromVariant(trellis, crop), ItemEntry.builder(crop.getCropItem()))))
-                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(TrellisUtil.getCropTrellisFromVariant(trellis, crop), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
-    }
-    public void decorTrellisDrops(TrellisVariant trellis, DecorativeVine vine) {
-        addDrop(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), LootTable.builder()
-                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), ItemEntry.builder(vine.getPlantItem()))))
-                .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
-                        .with(this.applyExplosionDecay(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
-    }
     public void registerTrellisLootTables(TrellisVariant trellis) {
         addDrop(TrellisUtil.getTrellisFromVariant(trellis));
         for (VineCrop crop : TrellisVariants.VineCrops) {
-            cropTrellisDrops(trellis, crop);
+            addDrop(TrellisUtil.getCropTrellisFromVariant(trellis, crop), LootTable.builder()
+                    .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                            .with(this.applyExplosionDecay(TrellisUtil.getCropTrellisFromVariant(trellis, crop), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
         }
         for (DecorativeVine vine : TrellisVariants.DecorativeVines) {
-            decorTrellisDrops(trellis, vine);
+            addDrop(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), LootTable.builder()
+                    .pool(LootPool.builder().rolls(ConstantLootNumberProvider.create(1.0F))
+                            .with(this.applyExplosionDecay(TrellisUtil.getDecorTrellisFromVariant(trellis, vine), ItemEntry.builder(TrellisUtil.getTrellisFromVariant(trellis))))));
         }
     }
 ```
