@@ -101,4 +101,4 @@ entries.add(TrellisUtil.getTrellisFromVariant(ExampleModTrellises.REDWOOD))
 ```
 ***
 
-**NOTE:** Custom vine crops and decorative vines aren't possible right now due to technical limitations.
+**NOTE:** Custom vine crops and decorative vines aren't possible due to technical limitations.
