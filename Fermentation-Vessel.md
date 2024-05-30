@@ -1,4 +1,4 @@
-Fermentation Vessels are workstation blocks crafted from Ceramic Clay and are used to ferment ingredients into new resources.
+Fermentation Vessels are crafting blocks crafted from Ceramic Clay and are used to ferment ingredients into new resources.
 
 <img src="https://github.com/Heccology/Bountiful-Cuisine-Wiki-Assets/blob/main/images/fermentation_vessel.gif" width="200" height="200">
 
