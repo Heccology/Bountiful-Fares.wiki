@@ -27,7 +27,7 @@ Honey Bottle = Mead Bottle
 
 Custom fermentation recipes can be registered using `addRecipe` method the FermentationRecipes class.
 
-Recipes can also use a custom container item using the fourth parameter (can be null if none is needed). A unique warning message will be used for different items, which can be translated using the key `warning.bountifulcuisine.fermentation_vessel.[COLLECTOR ITEM ID]`
+Recipes can also use a custom container item using the fourth parameter (can be null if none is needed). A unique warning message will be used for different items, which can be translated using the key `warning.bountifulfares.fermentation_vessel.[COLLECTOR ITEM ID]`
 
 Also, if an input item for a fermentation recipe should have a remaining item (for example, Glass Bottles from a Honey Bottle), the second parameter can be used to do so (can be null if not needed).
 
