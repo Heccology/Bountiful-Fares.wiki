@@ -9,7 +9,7 @@ Apple Trees generate in Forest biomes.
 
 Orange Trees generate in Jungle and Sparse Jungle biomes.
 
-Lemon Trees generate in River biomes AKA on riverbanks.
+Lemon Trees generate in River biomes [on riverbanks]
 
 Plum Trees generate in Meadow and Flower Forest biomes.
 
